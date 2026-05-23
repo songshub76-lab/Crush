@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>To My Beautiful Mehak ❤️</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#090909;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* Animated Background */
+body::before{
+    content:"";
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:
+    radial-gradient(circle at top left,#ff4f81 0%,transparent 25%),
+    radial-gradient(circle at bottom right,#ffb6c1 0%,transparent 25%),
+    radial-gradient(circle at center,#ff7aa2 0%,transparent 20%);
+    opacity:0.25;
+    z-index:-2;
+    animation:bgMove 10s ease-in-out infinite alternate;
+}
+
+@keyframes bgMove{
+    0%{transform:scale(1);}
+    100%{transform:scale(1.15);}
+}
+
+/* Floating Hearts */
+.hearts{
+    position:fixed;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    z-index:-1;
+}
+
+.hearts span{
+    position:absolute;
+    display:block;
+    color:#ff6b9d;
+    animation:float 12s linear infinite;
+    bottom:-100px;
+    opacity:0.7;
+    font-size:20px;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+    }
+    20%{
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+section{
+    min-height:100vh;
+    padding:100px 10%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+/* Glassmorphism */
+.glass{
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.15);
+    backdrop-filter:blur(14px);
+    -webkit-backdrop-filter:blur(14px);
+    border-radius:25px;
+    box-shadow:0 0 40px rgba(255,105,180,0.2);
+}
+
+/* Hero Section */
+.hero h1{
+    font-size:4rem;
+    font-family:'Playfair Display',serif;
+    margin-bottom:20px;
+    color:#fff;
+    text-shadow:0 0 20px rgba(255,105,180,0.6);
+    animation:fadeUp 1.5s ease;
+}
+
+.hero p{
+    max-width:750px;
+    line-height:1.9;
+    color:#f1d7e0;
+    font-size:1.1rem;
+    animation:fadeUp 2s ease;
+}
+
+.hero button{
+    margin-top:35px;
+    padding:15px 35px;
+    border:none;
+    border-radius:40px;
+    background:linear-gradient(45deg,#ff4f81,#ff7eb3);
+    color:white;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.4s;
+    box-shadow:0 0 25px rgba(255,105,180,0.5);
+}
+
+.hero button:hover{
+    transform:translateY(-5px) scale(1.05);
+    box-shadow:0 0 40px rgba(255,105,180,0.8);
+}
+
+/* Appreciation Section */
+.section-title{
+    font-size:3rem;
+    margin-bottom:30px;
+    font-family:'Playfair Display',serif;
+    color:#ffd6e5;
+}
+
+.text-box{
+    padding:40px;
+    max-width:900px;
+}
+
+.text-box p{
+    margin-bottom:20px;
+    line-height:2;
+    color:#f5dfe7;
+}
+
+/* Compliment Cards */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    width:100%;
+    margin-top:40px;
+}
+
+.card{
+    padding:30px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 35px rgba(255,105,180,0.5);
+}
+
+.card h3{
+    color:#ffd6e5;
+    line-height:1.7;
+}
+
+/* Timeline */
+.timeline{
+    width:100%;
+    max-width:900px;
+    position:relative;
+    margin-top:50px;
+}
+
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    width:3px;
+    height:100%;
+    background:#ff6b9d;
+}
+
+.timeline-item{
+    width:50%;
+    padding:20px 40px;
+    position:relative;
+}
+
+.timeline-item:nth-child(odd){
+    left:0;
+    text-align:right;
+}
+
+.timeline-item:nth-child(even){
+    left:50%;
+    text-align:left;
+}
+
+.timeline-item::before{
+    content:"❤️";
+    position:absolute;
+    top:25px;
+    right:-15px;
+    font-size:22px;
+}
+
+.timeline-item:nth-child(even)::before{
+    left:-15px;
+}
+
+.timeline-content{
+    padding:25px;
+}
+
+/* Love Letter */
+.letter{
+    max-width:950px;
+    padding:50px;
+}
+
+.letter p{
+    line-height:2.2;
+    color:#f8e7ee;
+    margin-bottom:20px;
+}
+
+/* Ending */
+.end h2{
+    font-size:3rem;
+    color:#fff;
+    text-shadow:0 0 25px rgba(255,105,180,0.8);
+    animation:pulse 2s infinite;
+}
+
+@keyframes pulse{
+    0%,100%{
+        transform:scale(1);
+    }
+    50%{
+        transform:scale(1.03);
+    }
+}
+
+footer{
+    margin-top:20px;
+    color:#f0cbd8;
+}
+
+/* Music Button */
+.music-btn{
+    position:fixed;
+    top:20px;
+    right:20px;
+    z-index:1000;
+    background:rgba(255,255,255,0.1);
+    border:none;
+    padding:15px;
+    border-radius:50%;
+    color:white;
+    cursor:pointer;
+    backdrop-filter:blur(10px);
+    font-size:18px;
+}
+
+/* Animations */
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:2.7rem;
+    }
+
+    .timeline::before{
+        left:10px;
+    }
+
+    .timeline-item{
+        width:100%;
+        padding-left:40px;
+        padding-right:10px;
+        left:0 !important;
+        text-align:left !important;
+    }
+
+    .timeline-item::before{
+        left:0 !important;
+        right:auto;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- Floating Hearts -->
+<div class="hearts">
+    <span style="left:10%; animation-delay:0s;">❤</span>
+    <span style="left:20%; animation-delay:2s;">❤</span>
+    <span style="left:35%; animation-delay:4s;">❤</span>
+    <span style="left:50%; animation-delay:1s;">❤</span>
+    <span style="left:65%; animation-delay:5s;">❤</span>
+    <span style="left:80%; animation-delay:3s;">❤</span>
+    <span style="left:90%; animation-delay:6s;">❤</span>
+</div>
+
+<!-- Music Button -->
+<button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mp3">
+</audio>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <h1>To My Beautiful Mehak ❤️</h1>
+
+    <p id="typingText"></p>
+
+    <button onclick="document.getElementById('appreciation').scrollIntoView()">
+        Read My Heart
+    </button>
+</section>
+
+<!-- APPRECIATION SECTION -->
+<section id="appreciation">
+
+    <h2 class="section-title">Everything About You Feels Beautiful</h2>
+
+    <div class="glass text-box">
+
+        <p>
+            Mehak, your smile carries a kind of peace that words can never fully explain.
+            It feels warm, soft, and comforting — like the world becomes calmer whenever
+            you smile. There’s something magical about the happiness in your face that
+            instantly brightens even the darkest moments.
+        </p>
+
+        <p>
+            Your eyes are honestly unforgettable. They hold softness, innocence, and
+            emotions that quietly touch my heart every single time I look at you.
+            Sometimes it feels like your eyes speak a language only my heart understands.
+        </p>
+
+        <p>
+            The beauty of your face is not just in how pretty you are —
+            it’s in the peace, kindness, and purity you carry within yourself.
+            You have this rare presence that makes everything feel lighter,
+            safer, and more meaningful.
+        </p>
+
+        <p>
+            Being loved by you feels like finding comfort in a chaotic world.
+            You make ordinary moments feel special, and your existence alone
+            adds happiness to my life in ways I can never fully describe.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- COMPLIMENT CARDS -->
+<section>
+
+    <h2 class="section-title">Little Things I Adore About You</h2>
+
+    <div class="cards">
+
+        <div class="glass card">
+            <h3>Your smile feels like peace.</h3>
+        </div>
+
+        <div class="glass card">
+            <h3>Your eyes hold an entire universe.</h3>
+        </div>
+
+        <div class="glass card">
+            <h3>You are the most beautiful part of my life.</h3>
+        </div>
+
+        <div class="glass card">
+            <h3>Even silence feels special with you.</h3>
+        </div>
+
+        <div class="glass card">
+            <h3>Your presence makes everything softer.</h3>
+        </div>
+
+        <div class="glass card">
+            <h3>You make love feel calm and genuine.</h3>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ROMANTIC QUOTES -->
+<section>
+
+    <h2 class="section-title">Words From My Heart</h2>
+
+    <div class="glass text-box">
+
+        <p>
+            “Some people look beautiful.  
+            But you… you feel beautiful to the soul.”
+        </p>
+
+        <p>
+            “Loving you is the calmest and happiest feeling my heart has ever known.”
+        </p>
+
+        <p>
+            “Your existence alone turns ordinary moments into beautiful memories.”
+        </p>
+
+    </div>
+
+</section>
+
+<!-- TIMELINE -->
+<section>
+
+    <h2 class="section-title">Our Beautiful Journey</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <div class="glass timeline-content">
+                <h3>The First Time I Saw You</h3>
+                <p>
+                    Something about you instantly stayed in my heart.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="glass timeline-content">
+                <h3>The Moment You Made Me Smile</h3>
+                <p>
+                    You turned simple moments into unforgettable memories.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="glass timeline-content">
+                <h3>Your Presence Became My Peace</h3>
+                <p>
+                    Every conversation with you started feeling comforting.
+                </p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="glass timeline-content">
+                <h3>Every Day Feels Magical</h3>
+                <p>
+                    Life simply feels softer and happier with you beside me.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LOVE LETTER -->
+<section>
+
+    <h2 class="section-title">A Letter For You</h2>
+
+    <div class="glass letter">
+
+        <p>
+            My dearest Mehak,
+        </p>
+
+        <p>
+            Sometimes I wonder if you truly realize how special you are to me.
+            You are not just someone I love — you are someone who brings peace
+            into my life in the gentlest way possible.
+        </p>
+
+        <p>
+            Your smile has this warmth that stays in my thoughts long after I see it.
+            Your eyes carry softness that makes my heart feel calm.
+            Even the smallest moments with you somehow become meaningful memories.
+        </p>
+
+        <p>
+            I admire your kindness, your beauty, your innocence,
+            and the comfort that comes with your presence.
+            You have a heart that deserves endless appreciation and care.
+        </p>
+
+        <p>
+            Thank you for existing in my life.
+            Thank you for every smile, every conversation,
+            every little moment that made my days brighter.
+        </p>
+
+        <p>
+            No matter how many beautiful words exist in this world,
+            they will never be enough to fully describe what you mean to me.
+        </p>
+
+        <p>
+            You are genuinely one of the most beautiful blessings my heart has ever known.
+        </p>
+
+        <p>
+            Forever yours ❤️
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ENDING -->
+<section class="end">
+
+    <h2>Forever Grateful For You, Mehak ❤️</h2>
+
+    <footer>
+        Made with love, emotions, and endless appreciation ✨
+    </footer>
+
+</section>
+
+<script>
+
+/* Typing Effect */
+const text = "You are the softest and most beautiful feeling my heart has ever known.";
+let index = 0;
+
+function typeEffect(){
+    if(index < text.length){
+        document.getElementById("typingText").innerHTML += text.charAt(index);
+        index++;
+        setTimeout(typeEffect, 45);
+    }
+}
+
+typeEffect();
+
+/* Music Toggle */
+const music = document.getElementById("bgMusic");
+
+function toggleMusic(){
+
+    if(music.paused){
+        music.play();
+    }
+    else{
+        music.pause();
+    }
+}
+
+</script>
+
+</body>
+</html>
